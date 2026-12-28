@@ -20,7 +20,6 @@ new=$(mktemp)
 trap 'rm -f "$new"' EXIT
 printf '%s\n' "$sums" | awk -v version="$version" '
   NR == FNR { sum[$2] = $1; next }
-  /^  version "/ { sub(/"[^"]*"/, "\"" version "\"") }
   /^ +url "/ {
     sub(/download\/v[^\/]*/, "download/v" version)
     file = $2; gsub(/.*\/|"/, "", file)

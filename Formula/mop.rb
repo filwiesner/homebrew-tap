@@ -1,7 +1,6 @@
 class Mop < Formula
   desc "Checks Kotlin and Swift code against your team's guidelines"
   homepage "https://github.com/filwiesner/mop"
-  version "0.1.5"
   license "MIT"
 
   on_macos do
