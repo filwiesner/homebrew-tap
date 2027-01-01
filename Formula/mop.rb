@@ -8,8 +8,8 @@ class Mop < Formula
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/filwiesner/mop/releases/download/v0.2.1/mop-macos-arm64.tar.gz"
-      sha256 "0e83d04920fe4a2ec17f3db4cd3902f752dd8ea07dbaebb8c15c3eef5c8ef7f8"
+      url "https://github.com/filwiesner/mop/releases/download/v0.2.2/mop-macos-arm64.tar.gz"
+      sha256 "ca0ad5b22b0155f0192c974d4732026cf09e73a8d57d42b8e45638c61063e692"
     end
   end
 
@@ -17,8 +17,8 @@ class Mop < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/filwiesner/mop/releases/download/v0.2.1/mop-linux-x86_64.tar.gz"
-      sha256 "3f4f0349e4afc8fef4d96d3316e09317b5d6a5f794b9815db134f49f7fadfbc0"
+      url "https://github.com/filwiesner/mop/releases/download/v0.2.2/mop-linux-x86_64.tar.gz"
+      sha256 "dab093b89f51588e5d625bfd7d83946cd81716c7658d966838e903aff6924e7a"
     end
   end
 
